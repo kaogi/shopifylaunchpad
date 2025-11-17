@@ -1,0 +1,115 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navigation from '../components/Navigation.astro';
+import Hero from '../components/Hero.astro';
+
+const title = "Entrepreneur Startup Guides";
+const description = "Complete step-by-step guides for launching your first online store. Master Shopify setup, product selection, marketing strategies, and scaling your e-commerce business.";
+const keywords = ["entrepreneur guide", "start online store", "shopify tutorial", "e-commerce startup", "store setup guide"];
+const siteName = "ShopifyLaunchpad";
+const navItems = [{"label": "Home", "slug": "home"}, {"label": "Shopify Partner Benefits", "slug": "shopify-partner-benefits"}, {"label": "Shopify Admin & App Store Guide", "slug": "shopify-admin-app-store-guide"}, {"label": "Exclusive Trial Offers", "slug": "exclusive-trial-offers"}, {"label": "Entrepreneur Startup Guides", "slug": "entrepreneur-startup-guides"}];
+const currentPath = Astro.url.pathname;
+---
+
+<BaseLayout {title} {description} {keywords}>
+  <Navigation {siteName} {navItems} {currentPath} />
+
+  <Hero
+    title="Launch Your Online Store with Confidence and Expert Guidance"
+    subtitle="Comprehensive entrepreneur guides that transform your e-commerce dreams into a profitable reality, from first setup to your first thousand customers."
+  />
+
+  <!-- Content sections -->
+  <div class="content-wrapper">
+    <section class="content-section">
+      <h2>Your Complete Roadmap to E-Commerce Success</h2>
+      <p>Starting an online store can feel overwhelming, but it doesn&#39;t have to be. Our entrepreneur startup guides break down every aspect of launching your e-commerce business into manageable, actionable steps. Whether you&#39;re a first-time entrepreneur or transitioning from a traditional business model, these guides provide the foundation you need to build a thriving online store. We cover everything from choosing your niche and setting up your Shopify store to mastering digital marketing and scaling your operations. Each guide is designed to save you time, money, and frustration by sharing proven strategies that successful entrepreneurs use every day. You&#39;ll learn how to avoid common pitfalls, leverage the right tools, and make informed decisions that accelerate your path to profitability. With our step-by-step approach, you&#39;ll gain the confidence to launch your store and the knowledge to grow it sustainably.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Essential Topics Our Guides Cover</h2>
+      <p>Our comprehensive guide library addresses every critical aspect of your entrepreneurial journey. Learn how to conduct market research and validate your product ideas before investing significant resources. Master Shopify store setup with tutorials that walk you through theme selection, payment gateway configuration, and essential app integration. Discover product sourcing strategies, including dropshipping, wholesale partnerships, and private label manufacturing. Dive into conversion-optimized web design principles that turn browsers into buyers. Explore digital marketing fundamentals, from SEO and content marketing to paid advertising and social media strategies. Understand inventory management, fulfillment logistics, and customer service best practices. Get insider knowledge on financial planning, including budgeting, pricing strategies, and cash flow management. Plus, learn advanced scaling techniques that help you grow from your first sale to six figures and beyond. Each guide includes real-world examples, downloadable templates, and actionable checklists.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Why Our Startup Guides Stand Out</h2>
+      <p>Unlike generic business advice, our guides are specifically tailored for Shopify entrepreneurs starting their first online store. Every strategy, tool recommendation, and tactic has been tested in real e-commerce environments. We understand the unique challenges you face, from limited budgets to learning curves, and provide practical solutions that work. Our guides are regularly updated to reflect the latest e-commerce trends, platform features, and marketing techniques, ensuring you&#39;re always working with current information. Written in clear, jargon-free language, these resources are accessible whether you&#39;re tech-savvy or just getting started with digital tools. We focus on cost-effective strategies that deliver maximum impact, perfect for bootstrapped entrepreneurs. The modular structure allows you to follow guides sequentially or jump to specific topics based on your current needs. Most importantly, our guides emphasize sustainable growth over get-rich-quick schemes, helping you build a business that lasts.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>From Setup to Scale: Your Learning Path</h2>
+      <ul>
+        
+      </ul>
+    </section>
+
+    <section class="content-section">
+      <h2>Start Your E-Commerce Journey Today</h2>
+      <p>Ready to turn your entrepreneurial vision into reality? Our startup guides give you everything needed to launch and grow a successful online store. Access step-by-step tutorials, downloadable resources, and expert insights that eliminate guesswork from your journey. Join thousands of entrepreneurs who have used these guides to build thriving e-commerce businesses. Take advantage of exclusive Shopify deals available through ShopifyLaunchpad and start with the tools and knowledge that set you up for success. Whether you want to create a side income or build a full-time business, your e-commerce journey begins here. Browse our complete guide library now and take the first step toward financial independence and entrepreneurial freedom. Your future customers are waiting.</p>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+    background: white;
+  }
+
+  .content-section {
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+  }
+
+  .content-section:not(:last-child) {
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .content-section h2 {
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--color-primary, #2563eb);
+    position: relative;
+    padding-bottom: 0.75rem;
+  }
+
+  .content-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--color-primary, #2563eb), var(--color-accent, #3b82f6));
+    border-radius: 2px;
+  }
+
+  .content-section p {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: var(--color-text, #374151);
+    margin-bottom: 1.25rem;
+    max-width: 80ch;
+  }
+
+  .content-section p:last-child {
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 768px) {
+    .content-wrapper {
+      padding: 2rem 1rem;
+    }
+
+    .content-section {
+      padding: 2rem 0;
+    }
+
+    .content-section h2 {
+      margin-bottom: 1rem;
+    }
+  }
+</style>

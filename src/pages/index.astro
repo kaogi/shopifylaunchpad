@@ -1,0 +1,115 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navigation from '../components/Navigation.astro';
+import Hero from '../components/Hero.astro';
+
+const title = "Home";
+const description = "Get exclusive Shopify deals with free trials and $1 for 3 months offers. Start your online store today with step-by-step guides and special discounts.";
+const keywords = ["shopify", "shopify free trial", "shopify discount", "start online store", "e-commerce platform"];
+const siteName = "ShopifyLaunchpad";
+const navItems = [{"label": "Home", "slug": "home"}, {"label": "Shopify Partner Benefits", "slug": "shopify-partner-benefits"}, {"label": "Shopify Admin & App Store Guide", "slug": "shopify-admin-app-store-guide"}, {"label": "Exclusive Trial Offers", "slug": "exclusive-trial-offers"}, {"label": "Entrepreneur Startup Guides", "slug": "entrepreneur-startup-guides"}];
+const currentPath = Astro.url.pathname;
+---
+
+<BaseLayout {title} {description} {keywords}>
+  <Navigation {siteName} {navItems} {currentPath} />
+
+  <Hero
+    title="Launch Your Dream Online Store with Exclusive Shopify Deals"
+    subtitle="Access special trial offers, premium discounts, and expert guidance to build a thriving e-commerce business from day one."
+  />
+
+  <!-- Content sections -->
+  <div class="content-wrapper">
+    <section class="content-section">
+      <h2>Why Choose Shopify for Your E-Commerce Journey</h2>
+      <p>Starting an online store has never been more accessible, and Shopify stands as the leading e-commerce platform trusted by millions of entrepreneurs worldwide. Whether you&#39;re a first-time seller or an established business owner looking to expand online, Shopify provides everything you need to succeed. The platform combines powerful selling tools, stunning customizable themes, secure payment processing, and reliable hosting all in one place. What sets Shopify apart is its intuitive interface that requires no coding knowledge, allowing you to focus on what matters most: growing your business. With built-in marketing features, comprehensive analytics, and 24/7 customer support, you&#39;ll have all the resources necessary to transform your business idea into a profitable reality. Plus, with our exclusive deals, you can start your journey with minimal upfront investment.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Exclusive Shopify Trial Offers Available Now</h2>
+      <p>Take advantage of limited-time promotional offers designed specifically for new entrepreneurs. Our platform connects you with the best Shopify deals currently available, including extended free trials and special pricing plans. The most popular offer allows you to test Shopify for just $1 for your first three months, giving you ample time to build your store, add products, and start making sales before committing to the regular monthly fee. This incredible discount means you can invest your capital into inventory, marketing, and growing your business rather than expensive platform fees. These promotional periods provide full access to Shopify&#39;s robust features, including unlimited products, professional themes, abandoned cart recovery, discount codes, and gift cards. There&#39;s no better time to start your e-commerce venture than today with these unbeatable offers that reduce your financial risk while maximizing your potential for success.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Everything You Need to Start Selling Online</h2>
+      <p>Shopify isn&#39;t just a website builder; it&#39;s a complete e-commerce ecosystem designed to support every aspect of your online business. From the moment you sign up, you&#39;ll have access to professionally designed themes that are mobile-responsive and conversion-optimized. The platform seamlessly integrates with over 100 payment gateways, ensuring your customers can check out securely using their preferred payment method. Inventory management tools help you track stock levels, manage variants, and automate reordering. Built-in SEO features ensure your products get discovered by search engines, while social media integration lets you sell directly on Facebook, Instagram, and other platforms. Shopify also provides shipping solutions with discounted rates from major carriers, automatic tax calculations, and the ability to sell both physical and digital products. Whether you&#39;re dropshipping, manufacturing your own products, or offering services, Shopify adapts to your unique business model with flexible apps and extensions.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Step-by-Step Guidance for E-Commerce Success</h2>
+      <ul>
+        
+      </ul>
+    </section>
+
+    <section class="content-section">
+      <h2>Start Your E-Commerce Journey Today</h2>
+      <p>The perfect time to launch your online business is right now. With exclusive Shopify trial offers providing low-risk entry points and comprehensive support resources at your fingertips, you have everything needed to succeed. Don&#39;t let another day pass wondering what could be possible. Thousands of entrepreneurs just like you have transformed their lives by taking that crucial first step. Whether you dream of financial freedom, want to turn your passion into profit, or desire the flexibility of running a business from anywhere in the world, Shopify makes it achievable. Click below to access the latest promotional offers and begin building your store today. Within minutes, you can have your own professional e-commerce website ready to accept orders. Join the thriving community of Shopify merchants who have discovered that building a successful online business is not only possible but incredibly rewarding. Your future customers are already searching for what you have to offer.</p>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+    background: white;
+  }
+
+  .content-section {
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+  }
+
+  .content-section:not(:last-child) {
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .content-section h2 {
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--color-primary, #2563eb);
+    position: relative;
+    padding-bottom: 0.75rem;
+  }
+
+  .content-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--color-primary, #2563eb), var(--color-accent, #3b82f6));
+    border-radius: 2px;
+  }
+
+  .content-section p {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: var(--color-text, #374151);
+    margin-bottom: 1.25rem;
+    max-width: 80ch;
+  }
+
+  .content-section p:last-child {
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 768px) {
+    .content-wrapper {
+      padding: 2rem 1rem;
+    }
+
+    .content-section {
+      padding: 2rem 0;
+    }
+
+    .content-section h2 {
+      margin-bottom: 1rem;
+    }
+  }
+</style>

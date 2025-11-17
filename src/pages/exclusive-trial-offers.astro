@@ -1,0 +1,115 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navigation from '../components/Navigation.astro';
+import Hero from '../components/Hero.astro';
+
+const title = "Exclusive Trial Offers";
+const description = "Get exclusive Shopify trial offers including free trials and $1 for 3 months promotions. Start your e-commerce store today with minimal investment.";
+const keywords = ["shopify free trial", "shopify promo", "dollar trial offer", "shopify discount code", "trial promotion"];
+const siteName = "ShopifyLaunchpad";
+const navItems = [{"label": "Home", "slug": "home"}, {"label": "Shopify Partner Benefits", "slug": "shopify-partner-benefits"}, {"label": "Shopify Admin & App Store Guide", "slug": "shopify-admin-app-store-guide"}, {"label": "Exclusive Trial Offers", "slug": "exclusive-trial-offers"}, {"label": "Entrepreneur Startup Guides", "slug": "entrepreneur-startup-guides"}];
+const currentPath = Astro.url.pathname;
+---
+
+<BaseLayout {title} {description} {keywords}>
+  <Navigation {siteName} {navItems} {currentPath} />
+
+  <Hero
+    title="Launch Your E-Commerce Dream with Exclusive Shopify Trial Offers"
+    subtitle="Access special promotional pricing and start building your online store for just $1 for three months with our exclusive trial deals."
+  />
+
+  <!-- Content sections -->
+  <div class="content-wrapper">
+    <section class="content-section">
+      <h2>Why Choose Our Exclusive Shopify Trial Promotions</h2>
+      <p>Starting an e-commerce business has never been more accessible or affordable. Through our partnership with Shopify, we bring you exclusive trial offers that dramatically reduce your startup costs while giving you full access to the world&#39;s leading e-commerce platform. These aren&#39;t your standard trial offers—we&#39;ve negotiated special promotional rates that give aspiring entrepreneurs like you the opportunity to test, build, and launch your online store with minimal financial risk. Whether you&#39;re transitioning from a side hustle to a full-time business or launching your first entrepreneurial venture, our exclusive Shopify promo codes provide the foundation you need. You&#39;ll get complete access to Shopify&#39;s robust features, including customizable themes, secure payment processing, inventory management, and marketing tools—all at a fraction of the regular cost. This means you can invest more resources into product development, marketing, and growing your business rather than expensive platform fees.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Available Shopify Free Trial and Discount Offers</h2>
+      <p>We currently feature multiple exclusive trial promotions designed to fit different business needs and budgets. Our most popular offer is the $1 for 3 months trial, which gives you full platform access for an entire quarter at an unbeatable price point. This extended trial period is perfect for entrepreneurs who need time to source products, design their store, and develop their marketing strategy without the pressure of high monthly fees. Additionally, we provide access to Shopify&#39;s standard free trial periods, allowing you to explore the platform risk-free before committing any payment. Some promotional periods also include exclusive Shopify discount codes that can be applied to your first few months of service, offering savings of up to 70% off regular pricing. These offers are particularly valuable for seasonal businesses, dropshippers testing new niches, or established businesses migrating from other platforms. Each trial offer includes full customer support, access to the Shopify app store, and the ability to process real transactions—meaning you can start generating revenue immediately without waiting for your trial to end.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>Maximize Your Shopify Trial Period for Success</h2>
+      <p>Getting the most value from your Shopify trial promotion requires strategic planning and focused execution. During your trial period, prioritize setting up your store&#39;s foundation: select a theme that resonates with your brand identity, configure your payment gateways and shipping options, and upload your initial product catalog with compelling descriptions and high-quality images. Use this time to familiarize yourself with Shopify&#39;s intuitive dashboard and explore essential apps that can enhance your store&#39;s functionality—many offer their own free trials that align perfectly with your Shopify promotional period. Test your checkout process thoroughly to ensure a smooth customer experience, and establish your brand presence by connecting your domain and setting up professional email addresses. Don&#39;t forget to leverage Shopify&#39;s built-in SEO features and create essential pages like About Us, Contact, and clear return policies. If you&#39;re using the dollar trial offer, consider this your runway to validate your business concept, test different marketing channels, and gather initial customer feedback. By the time your promotional period ends, you&#39;ll have a fully functional store with real-world data to inform your business decisions moving forward.</p>
+    </section>
+
+    <section class="content-section">
+      <h2>What&#39;s Included in Your Exclusive Trial Access</h2>
+      <ul>
+        
+      </ul>
+    </section>
+
+    <section class="content-section">
+      <h2>Start Your E-Commerce Journey Today</h2>
+      <p>Don&#39;t let high startup costs hold back your entrepreneurial dreams. These exclusive Shopify trial offers represent a limited-time opportunity to launch your online business with minimal financial risk and maximum potential. Whether you choose the dollar trial offer or the extended free trial, you&#39;re gaining access to the same powerful platform that supports over two million businesses worldwide—from solo entrepreneurs to major brands. The e-commerce industry continues to grow exponentially, and there&#39;s never been a better time to claim your share of the market. Every day you wait is another day your competitors are building their customer base and brand presence. Click below to access your exclusive Shopify promo code and begin building your store today. Our team at ShopifyLaunchpad is here to support you every step of the way, from selecting the right trial offer to launching your first successful marketing campaign. Remember, the most successful entrepreneurs aren&#39;t the ones with perfect plans—they&#39;re the ones who take action. Your future customers are searching for products right now. Make sure they find your store. Activate your exclusive trial promotion now and transform your business idea into reality.</p>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .content-wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+    background: white;
+  }
+
+  .content-section {
+    padding: 3rem 0;
+    margin-bottom: 2rem;
+  }
+
+  .content-section:not(:last-child) {
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .content-section h2 {
+    font-size: clamp(1.75rem, 4vw, 2.25rem);
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    color: var(--color-primary, #2563eb);
+    position: relative;
+    padding-bottom: 0.75rem;
+  }
+
+  .content-section h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, var(--color-primary, #2563eb), var(--color-accent, #3b82f6));
+    border-radius: 2px;
+  }
+
+  .content-section p {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: var(--color-text, #374151);
+    margin-bottom: 1.25rem;
+    max-width: 80ch;
+  }
+
+  .content-section p:last-child {
+    margin-bottom: 0;
+  }
+
+  @media (max-width: 768px) {
+    .content-wrapper {
+      padding: 2rem 1rem;
+    }
+
+    .content-section {
+      padding: 2rem 0;
+    }
+
+    .content-section h2 {
+      margin-bottom: 1rem;
+    }
+  }
+</style>

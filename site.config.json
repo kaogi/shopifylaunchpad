@@ -1,0 +1,74 @@
+{
+  "site_name": "ShopifyLaunchpad",
+  "site_tagline": "Start Your E-Commerce Journey with Exclusive Shopify Deals",
+  "pages": [
+    {
+      "title": "Home",
+      "slug": "home",
+      "description": "Discover exclusive Shopify trial offers and discounts. Access free trials, $1 for 3 months promotions, and comprehensive guides to start your online store today.",
+      "keywords": [
+        "shopify",
+        "shopify free trial",
+        "shopify discount",
+        "start online store",
+        "e-commerce platform"
+      ]
+    },
+    {
+      "title": "Shopify Partner Benefits",
+      "slug": "shopify-partner-benefits",
+      "description": "Explore Shopify Partner program advantages, exclusive resources, and tools. Learn how to maximize your partnership and grow your e-commerce business.",
+      "keywords": [
+        "shopify partner",
+        "partner program",
+        "shopify affiliate",
+        "partner benefits",
+        "e-commerce solutions"
+      ]
+    },
+    {
+      "title": "Shopify Admin & App Store Guide",
+      "slug": "shopify-admin-app-store-guide",
+      "description": "Master your Shopify admin dashboard and discover essential apps from the Shopify App Store to optimize your online store performance and sales.",
+      "keywords": [
+        "shopify admin",
+        "shopify app store",
+        "shopify login",
+        "store management",
+        "shopify apps"
+      ]
+    },
+    {
+      "title": "Exclusive Trial Offers",
+      "slug": "exclusive-trial-offers",
+      "description": "Access exclusive Shopify trial offers including free trials and special $1 for 3 months promotions. Start your e-commerce business with minimal investment.",
+      "keywords": [
+        "shopify free trial",
+        "shopify promo",
+        "dollar trial offer",
+        "shopify discount code",
+        "trial promotion"
+      ]
+    },
+    {
+      "title": "Entrepreneur Startup Guides",
+      "slug": "entrepreneur-startup-guides",
+      "description": "Step-by-step guides for entrepreneurs launching their first online store. Learn store setup, product selection, marketing strategies, and scaling tips.",
+      "keywords": [
+        "entrepreneur guide",
+        "start online store",
+        "shopify tutorial",
+        "e-commerce startup",
+        "store setup guide"
+      ]
+    }
+  ],
+  "color_scheme": {
+    "primary": "#5E8E3E",
+    "secondary": "#96BF48",
+    "accent": "#F4B942",
+    "text": "#333333",
+    "background": "#ffffff"
+  },
+  "homepage_focus": "Get exclusive access to Shopify free trials, $1 for 3 months promotions, and expert guides to launch your online store successfully"
+}
