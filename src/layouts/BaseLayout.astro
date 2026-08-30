@@ -41,13 +41,8 @@ const ogImageUrl = ogImage || `${siteUrl}/og-image.jpg`;
     <meta property="twitter:description" content={description} />
     <meta property="twitter:image" content={ogImageUrl} />
 
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="{{GOOGLE_FONTS_URL}}" rel="stylesheet" />
-
-    <!-- Preload critical assets -->
-    <link rel="preload" as="style" href="/styles/global.css" />
+    <link rel="stylesheet" href="/styles/global.css" />
+    <script is:inline defer data-domain="shopifylaunchpad.pages.dev" src="https://plausible.gsc.yt/js/script.js"></script>
   </head>
   <body class="font-body text-neutral-900 bg-white antialiased">
     <slot name="header" />
